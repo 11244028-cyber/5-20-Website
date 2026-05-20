@@ -1,0 +1,677 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>慈濟大學 - 慈悲喜捨，以人為本 | Buddhist Tzu Chi University</title>
+  
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="慈濟大學（Buddhist Tzu Chi University）是一所位於台灣花蓮的私立綜合型大學。以「尊重生命，以人為本」為宗旨，融合慈濟人文精神與學術專業，培育具備利他精神與全球視野的優秀人才。">
+  <meta name="keywords" content="慈濟大學, 慈大, TCU, 花蓮大學, 沉默導師, 慈誠懿德, 醫學院, 慈悲喜捨, 台灣私立大學">
+  <meta name="author" content="Tzu Chi University Showcase">
+  
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://tcu-showcase.vercel.app/">
+  <meta property="og:title" content="慈濟大學 - 慈悲喜捨，以人為本">
+  <meta property="og:description" content="探索慈濟大學的獨特教育價值：結合專業與利他精神，擁有全球首創沉默導師課程與溫暖的慈誠懿德關懷制度。">
+  <meta property="og:image" content="./assets/hero-bg.png">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Noto+Sans+TC:wght@300;400;500;700&display=swap" rel="stylesheet">
+  
+  <!-- FontAwesome Icons for modern UI -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <header class="navbar" id="site-header">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo" id="nav-logo-link">
+        <div class="logo-icon"><i class="fa-solid fa-leaf"></i></div>
+        <div class="logo-text">
+          <span class="logo-title">慈濟大學</span>
+          <span class="logo-subtitle">Tzu Chi University</span>
+        </div>
+      </a>
+      
+      <nav class="nav-menu" id="nav-menu-list">
+        <a href="#hero" class="nav-link active" id="link-hero">首頁</a>
+        <a href="#about" class="nav-link" id="link-about">學校簡介</a>
+        <a href="#colleges" class="nav-link" id="link-colleges">學院介紹</a>
+        <a href="#features" class="nav-link" id="link-features">特色亮點</a>
+        <a href="#gallery" class="nav-link" id="link-gallery">校園風光</a>
+        <a href="#contact" class="nav-link" id="link-contact">聯絡我們</a>
+      </nav>
+      
+      <div class="nav-actions">
+        <!-- Theme Toggle Button -->
+        <button class="theme-toggle" id="theme-toggle-btn" aria-label="切換深淺色模式">
+          <i class="fa-solid fa-moon"></i>
+        </button>
+        <!-- Mobile Menu Toggle Button -->
+        <button class="mobile-toggle" id="mobile-menu-btn" aria-label="開啟導覽選單">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero-section" id="hero" style="background-image: linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.65)), url('./assets/hero-bg.png');">
+    <div class="hero-overlay"></div>
+    <div class="hero-content scroll-reveal">
+      <div class="hero-badge">
+        <i class="fa-solid fa-graduation-cap"></i> 慈濟人文與學術專業的典範大學
+      </div>
+      <h1 id="hero-main-title">慈悲喜捨<span class="highlight">．</span>以人為本</h1>
+      <p class="hero-description">
+        坐落於雄偉的中央山脈旁，慈濟大學秉持「尊重生命」的精神，將人文關懷注入專業教育，培育具備利他情懷、實踐永續發展的全球公民。
+      </p>
+      <div class="hero-buttons">
+        <a href="#about" class="btn btn-primary" id="btn-hero-explore">探索校園 <i class="fa-solid fa-arrow-down"></i></a>
+        <a href="#colleges" class="btn btn-outline" id="btn-hero-colleges">了解學院</a>
+      </div>
+    </div>
+    
+    <!-- Floating Stats Bar -->
+    <div class="stats-bar scroll-reveal">
+      <div class="stat-item">
+        <span class="stat-number">3</span>
+        <span class="stat-label">大特色校區</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat-item">
+        <span class="stat-number">4</span>
+        <span class="stat-label">主軸特色學院</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat-item">
+        <span class="stat-number">1:11</span>
+        <span class="stat-label">優質師生比</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat-item">
+        <span class="stat-number">100%</span>
+        <span class="stat-label">無負債健全財務</span>
+      </div>
+    </div>
+  </section>
+
+  <main>
+    <!-- About Section -->
+    <section class="about-section" id="about">
+      <div class="container">
+        <div class="section-header scroll-reveal">
+          <span class="section-tag">ABOUT TCU</span>
+          <h2>關於慈濟大學</h2>
+          <div class="section-line"></div>
+        </div>
+        
+        <div class="about-grid">
+          <div class="about-text-content scroll-reveal">
+            <h3>融匯「大愛」與「專業」的學府</h3>
+            <p>
+              慈濟大學由慈濟基金會創立，承襲證嚴上人對於教育的宏願。2024 年 8 月，慈濟大學與慈濟科技大學正式合併，開創了更為多元、完整的教育架構。
+            </p>
+            <p>
+              我們不只教授學術與科技專業，更以「感恩、尊重、愛」為核心理念，推動全人教育。在這裡，每一位學生都是一顆良善的種子，在花蓮的純淨環境中茁壯成長。
+            </p>
+            
+            <div class="quote-box">
+              <i class="fa-solid fa-quote-left quote-icon"></i>
+              <p>「教育是淨化人心、造就人格的防線，也是培育英才的搖籃。」</p>
+              <cite>— 創辦人 證嚴上人</cite>
+            </div>
+          </div>
+          
+          <div class="about-motto-cards">
+            <!-- Motto card 1 -->
+            <div class="motto-card scroll-reveal" id="motto-1">
+              <div class="motto-icon-box color-1">慈</div>
+              <div class="motto-content">
+                <h4>慈 (Benevolence)</h4>
+                <p>給予眾生快樂。以慈愛之心關懷世人，實踐無私的社會服務。</p>
+              </div>
+            </div>
+            <!-- Motto card 2 -->
+            <div class="motto-card scroll-reveal" id="motto-2">
+              <div class="motto-icon-box color-2">悲</div>
+              <div class="motto-content">
+                <h4>悲 (Compassion)</h4>
+                <p>拔除眾生痛苦。將專業融入醫療與關懷，救治病苦與解決困境。</p>
+              </div>
+            </div>
+            <!-- Motto card 3 -->
+            <div class="motto-card scroll-reveal" id="motto-3">
+              <div class="motto-icon-box color-3">喜</div>
+              <div class="motto-content">
+                <h4>喜 (Joy)</h4>
+                <p>見人行善而心生歡喜。培養積極樂觀的人生觀，樂於分享與付出。</p>
+              </div>
+            </div>
+            <!-- Motto card 4 -->
+            <div class="motto-card scroll-reveal" id="motto-4">
+              <div class="motto-icon-box color-4">捨</div>
+              <div class="motto-content">
+                <h4>捨 (Selfless Giving)</h4>
+                <p>無怨無悔地付出。不求回報的利他精神，達致心靈純淨的大捨境界。</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Colleges Section -->
+    <section class="colleges-section" id="colleges">
+      <div class="container">
+        <div class="section-header scroll-reveal">
+          <span class="section-tag">ACADEMICS</span>
+          <h2>四大特色學院</h2>
+          <div class="section-line"></div>
+          <p class="section-subtitle">融合人文素養與科技專業，為新時代培育具備實踐力的中堅人才</p>
+        </div>
+        
+        <div class="colleges-grid">
+          <!-- College Card 1 -->
+          <div class="college-card scroll-reveal" id="college-card-1">
+            <div class="college-img-container">
+              <img src="./assets/college-1.png" alt="醫學院" class="college-img">
+              <div class="college-tag">Medicine</div>
+            </div>
+            <div class="college-info">
+              <h3>醫學院</h3>
+              <p class="college-desc">
+                以「人本醫療」為核心，擁有全球獨創的模擬醫學課程與沉默導師捐贈體系。結合慈濟醫院醫學中心資源，培育守護生命尊嚴的良醫與優秀護理人員。
+              </p>
+              <ul class="college-fields">
+                <li><i class="fa-solid fa-circle-check"></i> 醫學系 / 護理學系</li>
+                <li><i class="fa-solid fa-circle-check"></i> 醫學檢驗生物技術學系</li>
+                <li><i class="fa-solid fa-circle-check"></i> 物理治療 / 職能治療學系</li>
+              </ul>
+              <a href="javascript:void(0)" class="college-btn" id="college-btn-1">探索學系 <i class="fa-solid fa-chevron-right"></i></a>
+            </div>
+          </div>
+
+          <!-- College Card 2 -->
+          <div class="college-card scroll-reveal" id="college-card-2">
+            <div class="college-img-container">
+              <img src="./assets/college-2.png" alt="生物醫學科技學院" class="college-img">
+              <div class="college-tag">Science</div>
+            </div>
+            <div class="college-info">
+              <h3>生物醫學科技學院</h3>
+              <p class="college-desc">
+                聚焦生技前沿科研與大健康產業，結合實驗室研究與跨國專案合作。專注於生物醫學、分子生物、中草藥研究與健康科技創新。
+              </p>
+              <ul class="college-fields">
+                <li><i class="fa-solid fa-circle-check"></i> 生命科學系</li>
+                <li><i class="fa-solid fa-circle-check"></i> 分子生物與人類遺傳學系</li>
+                <li><i class="fa-solid fa-circle-check"></i> 醫學資訊學系</li>
+              </ul>
+              <a href="javascript:void(0)" class="college-btn" id="college-btn-2">探索學系 <i class="fa-solid fa-chevron-right"></i></a>
+            </div>
+          </div>
+
+          <!-- College Card 3 -->
+          <div class="college-card scroll-reveal" id="college-card-3">
+            <div class="college-img-container">
+              <img src="./assets/college-3.png" alt="人文傳播暨社會科學院" class="college-img">
+              <div class="college-tag">Humanities</div>
+            </div>
+            <div class="college-info">
+              <h3>人文傳播暨社會科學院</h3>
+              <p class="college-desc">
+                以「人文關懷、社會實踐」為旨，結合大愛電視等傳播志業體。培育具備社會洞察力、數位傳播力與深厚人文素養的當代傳播與社工人才。
+              </p>
+              <ul class="college-fields">
+                <li><i class="fa-solid fa-circle-check"></i> 東方語文學系</li>
+                <li><i class="fa-solid fa-circle-check"></i> 英美語文學系</li>
+                <li><i class="fa-solid fa-circle-check"></i> 傳播學系 / 社會工作學系</li>
+              </ul>
+              <a href="javascript:void(0)" class="college-btn" id="college-btn-3">探索學系 <i class="fa-solid fa-chevron-right"></i></a>
+            </div>
+          </div>
+
+          <!-- College Card 4 -->
+          <div class="college-card scroll-reveal" id="college-card-4">
+            <div class="college-img-container">
+              <img src="./assets/college-4.png" alt="智慧永續管理學院" class="college-img">
+              <div class="college-tag">Management</div>
+            </div>
+            <div class="college-info">
+              <h3>智慧永續管理學院</h3>
+              <p class="college-desc">
+                因應數位轉型與綠色永續浪潮，培育具備國際視野之永續發展管理人才。著重於智慧管理、低碳碳盤查、ESG 與大數據分析實務。
+              </p>
+              <ul class="college-fields">
+                <li><i class="fa-solid fa-circle-check"></i> 國際服務管理學士學位學程</li>
+                <li><i class="fa-solid fa-circle-check"></i> 智慧科技管理學系</li>
+                <li><i class="fa-solid fa-circle-check"></i> 永續發展與綠色管理研究</li>
+              </ul>
+              <a href="javascript:void(0)" class="college-btn" id="college-btn-4">探索學系 <i class="fa-solid fa-chevron-right"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features-section" id="features">
+      <div class="container">
+        <div class="section-header scroll-reveal">
+          <span class="section-tag">UNIQUE VALUES</span>
+          <h2>慈濟特色亮點</h2>
+          <div class="section-line"></div>
+        </div>
+        
+        <div class="features-tabs scroll-reveal">
+          <div class="tabs-nav" id="tabs-navigation">
+            <button class="tab-btn active" data-tab="tab-mentor" id="btn-tab-mentor">
+              <i class="fa-solid fa-hands-holding-child"></i> 模擬醫學 (沉默導師)
+            </button>
+            <button class="tab-btn" data-tab="tab-parents" id="btn-tab-parents">
+              <i class="fa-solid fa-people-roof"></i> 慈誠懿德會
+            </button>
+            <button class="tab-btn" data-tab="tab-green" id="btn-tab-green">
+              <i class="fa-solid fa-seedling"></i> 綠色永續校園
+            </button>
+          </div>
+          
+          <div class="tabs-content">
+            <!-- Tab 1: Silent Mentor -->
+            <div class="tab-pane active" id="tab-mentor">
+              <div class="tab-grid">
+                <div class="tab-text">
+                  <h3>無言的教誨：沉默導師 (Silent Mentor)</h3>
+                  <p class="feature-highlight-text">
+                    「寧可在我身上錯劃千刀，也不願在病人身上劃錯一刀。」這是慈大沉默導師計畫的核心大愛精神。
+                  </p>
+                  <p>
+                    慈濟大學開創全球獨步之「模擬醫學人文課程」。大體捐贈者在逝世後，自願成為醫學生手術實習的導師。
+                  </p>
+                  <p>
+                    在課程前後，醫學生必須親自拜訪沉默導師的家屬，了解導師的生平故事、書寫生平並於課程中默禱致敬。這不僅僅是解剖技術的學習，更是一場深刻體會生命尊嚴、培養醫德與感恩心的生命教育課程。
+                  </p>
+                  <div class="feature-badges">
+                    <span class="f-badge"><i class="fa-solid fa-heart"></i> 生命尊重</span>
+                    <span class="f-badge"><i class="fa-solid fa-scale-balanced"></i> 醫德培育</span>
+                    <span class="f-badge"><i class="fa-solid fa-globe"></i> 全球醫界典範</span>
+                  </div>
+                </div>
+                <div class="tab-visual">
+                  <div class="image-overlay-card">
+                    <div class="overlay-card-icon"><i class="fa-solid fa-snowflake"></i></div>
+                    <h4>大愛與無私</h4>
+                    <p>醫學生在沉默導師身上領悟行醫的初心，將感激化作守護大眾健康的行動。</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Tab 2: Parents -->
+            <div class="tab-pane" id="tab-parents">
+              <div class="tab-grid">
+                <div class="tab-text">
+                  <h3>慈誠懿德會：校園裡的第二雙父母</h3>
+                  <p class="feature-highlight-text">
+                    離家求學不孤單！由來自全球的慈濟志工組成的「懿德爸爸、懿德媽媽」，為學生提供溫馨的家庭關懷。
+                  </p>
+                  <p>
+                    慈大特有的「慈誠懿德會」制度，由經過嚴謹培訓的社會賢達與志工，以「無私、陪伴、傾聽」的精神輔導學生。
+                  </p>
+                  <p>
+                    每個月的「慈懿日」，爸爸媽媽們會親自來到學校，帶來精美點心，並與學生聚會、聊天、分享生活經驗與職涯智慧。他們不僅在生活細節上關懷學生，更在心靈層面給予最溫柔的支持，成為學生求學路上強大的後盾。
+                  </p>
+                  <div class="feature-badges">
+                    <span class="f-badge"><i class="fa-solid fa-mug-hot"></i> 溫馨陪伴</span>
+                    <span class="f-badge"><i class="fa-solid fa-shield-heart"></i> 心靈後盾</span>
+                    <span class="f-badge"><i class="fa-solid fa-user-group"></i> 跨世代交流</span>
+                  </div>
+                </div>
+                <div class="tab-visual-parents">
+                  <div class="image-overlay-card">
+                    <div class="overlay-card-icon"><i class="fa-solid fa-house-chimney-user"></i></div>
+                    <h4>家一般的溫暖</h4>
+                    <p>陪伴結緣一輩子，許多畢業生在就業、成家後，仍與慈懿爸媽保持著深厚情誼。</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Tab 3: Green Campus -->
+            <div class="tab-pane" id="tab-green">
+              <div class="tab-grid">
+                <div class="tab-text">
+                  <h3>綠意盎然與環保低碳的永續校園</h3>
+                  <p class="feature-highlight-text">
+                    依傍巍峨山脈，與自然和諧共存。慈濟大學是一所融合環保實踐與綠色美學的典範大學。
+                  </p>
+                  <p>
+                    學校倡導素食環保、垃圾減量與資源回收。校區內建置雨水回收系統、太陽能發電設施，並廣植在地原生樹種，維持高度的生物多樣性。
+                  </p>
+                  <p>
+                    我們推動「無塑校園」，鼓勵學生攜帶環保餐具，並在日常學習中深植 ESG 永續管理與生態保育理念。校園內常可看見松鼠、白鷺鷥與多種鳥類棲息，是親近自然、陶冶心境的絕佳學習環境。
+                  </p>
+                  <div class="feature-badges">
+                    <span class="f-badge"><i class="fa-solid fa-wind"></i> 碳中和實踐</span>
+                    <span class="f-badge"><i class="fa-solid fa-droplet"></i> 水資源回收</span>
+                    <span class="f-badge"><i class="fa-solid fa-leaf"></i> 生態多樣性</span>
+                  </div>
+                </div>
+                <div class="tab-visual-green">
+                  <div class="image-overlay-card">
+                    <div class="overlay-card-icon"><i class="fa-solid fa-mountain-sun"></i></div>
+                    <h4>環抱於山海之間</h4>
+                    <p>在花蓮的好山好水間，實踐綠色大學的承諾，守護地球生態永續。</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery-section" id="gallery">
+      <div class="container">
+        <div class="section-header scroll-reveal">
+          <span class="section-tag">CAMPUS SCENERY</span>
+          <h2>校園風光與三大校區</h2>
+          <div class="section-line"></div>
+        </div>
+        
+        <!-- Filter Controls -->
+        <div class="gallery-filters scroll-reveal" id="gallery-filter-buttons">
+          <button class="filter-btn active" data-filter="all" id="btn-filter-all">全部校區</button>
+          <button class="filter-btn" data-filter="central" id="btn-filter-central">中央校區 (校本部)</button>
+          <button class="filter-btn" data-filter="jieren" id="btn-filter-jieren">介仁校區 (人社院)</button>
+          <button class="filter-btn" data-filter="jianguo" id="btn-filter-jianguo">建國校區 (科技校區)</button>
+        </div>
+        
+        <!-- Gallery Grid -->
+        <div class="gallery-grid scroll-reveal" id="gallery-container">
+          <!-- Item 1 -->
+          <div class="gallery-item" data-category="central" id="gallery-item-1">
+            <div class="gallery-img-wrapper">
+              <div class="gallery-placeholder style-central">
+                <i class="fa-solid fa-mountain"></i>
+                <span>中央校區 ． 靜思堂前</span>
+              </div>
+              <div class="gallery-overlay">
+                <div class="gallery-info">
+                  <h4>中央校區</h4>
+                  <p>巍峨宏偉的靜思堂與綠意草坪，是慈大最具標誌性的象徵景觀。</p>
+                  <span class="zoom-icon"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item 2 -->
+          <div class="gallery-item" data-category="jieren" id="gallery-item-2">
+            <div class="gallery-img-wrapper">
+              <div class="gallery-placeholder style-jieren">
+                <i class="fa-solid fa-school"></i>
+                <span>介仁校區 ． 人社中庭</span>
+              </div>
+              <div class="gallery-overlay">
+                <div class="gallery-info">
+                  <h4>介仁校區</h4>
+                  <p>綠樹夾道、紅磚走廊，充滿古典人文氣息的學習空間。</p>
+                  <span class="zoom-icon"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item 3 -->
+          <div class="gallery-item" data-category="jianguo" id="gallery-item-3">
+            <div class="gallery-img-wrapper">
+              <div class="gallery-placeholder style-jianguo">
+                <i class="fa-solid fa-flask"></i>
+                <span>建國校區 ． 實作大樓</span>
+              </div>
+              <div class="gallery-overlay">
+                <div class="gallery-info">
+                  <h4>建國校區</h4>
+                  <p>配備先進工程、健康照護與通識科技設備的現代化校區。</p>
+                  <span class="zoom-icon"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item 4 -->
+          <div class="gallery-item" data-category="central" id="gallery-item-4">
+            <div class="gallery-img-wrapper">
+              <div class="gallery-placeholder style-library">
+                <i class="fa-solid fa-book-open"></i>
+                <span>中央校區 ． 圖書館</span>
+              </div>
+              <div class="gallery-overlay">
+                <div class="gallery-info">
+                  <h4>慈大圖書館</h4>
+                  <p>採光充足、藏書豐富，提供學子舒適而安靜的學習天地。</p>
+                  <span class="zoom-icon"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item 5 -->
+          <div class="gallery-item" data-category="jieren" id="gallery-item-5">
+            <div class="gallery-img-wrapper">
+              <div class="gallery-placeholder style-lake">
+                <i class="fa-solid fa-water"></i>
+                <span>介仁校區 ． 慈意湖</span>
+              </div>
+              <div class="gallery-overlay">
+                <div class="gallery-info">
+                  <h4>慈意湖畔</h4>
+                  <p>清澈湖水與倒映的綠意，是師生課餘散步思索的好地方。</p>
+                  <span class="zoom-icon"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item 6 -->
+          <div class="gallery-item" data-category="jianguo" id="gallery-item-6">
+            <div class="gallery-img-wrapper">
+              <div class="gallery-placeholder style-garden">
+                <i class="fa-solid fa-tree"></i>
+                <span>建國校區 ． 綠能園區</span>
+              </div>
+              <div class="gallery-overlay">
+                <div class="gallery-info">
+                  <h4>綠能園區</h4>
+                  <p>結合永續與循環經濟的生態綠地，展示綠色科技應用成果。</p>
+                  <span class="zoom-icon"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact & Feedback Section -->
+    <section class="contact-section" id="contact">
+      <div class="container">
+        <div class="section-header scroll-reveal">
+          <span class="section-tag">GET IN TOUCH</span>
+          <h2>聯絡我們</h2>
+          <div class="section-line"></div>
+          <p class="section-subtitle">有任何關於報名、參訪或課程的疑問？歡迎填寫下方表單與我們聯繫！</p>
+        </div>
+        
+        <div class="contact-grid">
+          <!-- Info Column -->
+          <div class="contact-info scroll-reveal">
+            <h3>聯絡資訊</h3>
+            <p class="contact-intro">我們的服務團隊將於收到您的訊息後，儘速由專人與您取得聯繫。</p>
+            
+            <div class="info-list">
+              <div class="info-item">
+                <div class="info-icon"><i class="fa-solid fa-location-dot"></i></div>
+                <div class="info-text">
+                  <h4>學校地址</h4>
+                  <p>97004 花蓮市中央路三段 701 號 (中央校區)</p>
+                </div>
+              </div>
+
+              <div class="info-item">
+                <div class="info-icon"><i class="fa-solid fa-phone"></i></div>
+                <div class="info-text">
+                  <h4>聯絡電話</h4>
+                  <p>+886-3-8565301</p>
+                </div>
+              </div>
+
+              <div class="info-item">
+                <div class="info-icon"><i class="fa-solid fa-envelope"></i></div>
+                <div class="info-text">
+                  <h4>電子信箱</h4>
+                  <p>tcuinfo@tcu.edu.tw</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Embed Map Placeholder (represented as visual beautiful card) -->
+            <div class="map-card">
+              <div class="map-icon"><i class="fa-solid fa-map-location-dot"></i></div>
+              <div class="map-details">
+                <h5>花蓮山水相伴的校園</h5>
+                <p>搭乘台鐵至花蓮火車站，車程約 5-10 分鐘即可抵達校本部。</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Form Column -->
+          <div class="contact-form-container scroll-reveal">
+            <form id="contact-form" novalidate>
+              <div class="form-group">
+                <label for="user-name">您的姓名 <span class="required">*</span></label>
+                <div class="input-wrapper">
+                  <i class="fa-solid fa-user input-icon"></i>
+                  <input type="text" id="user-name" name="name" placeholder="請輸入姓名" required>
+                </div>
+                <span class="error-msg" id="name-error">姓名為必填欄位</span>
+              </div>
+
+              <div class="form-group">
+                <label for="user-email">電子信箱 <span class="required">*</span></label>
+                <div class="input-wrapper">
+                  <i class="fa-solid fa-envelope input-icon"></i>
+                  <input type="email" id="user-email" name="email" placeholder="example@email.com" required>
+                </div>
+                <span class="error-msg" id="email-error">請輸入格式正確的電子信箱</span>
+              </div>
+
+              <div class="form-group">
+                <label for="message-subject">主旨</label>
+                <div class="input-wrapper">
+                  <i class="fa-solid fa-circle-info input-icon"></i>
+                  <select id="message-subject" name="subject">
+                    <option value="admission">招生諮詢</option>
+                    <option value="visit">校園參訪</option>
+                    <option value="cooperation">產學合作</option>
+                    <option value="other">其他諮詢</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="user-message">留言內容 <span class="required">*</span></label>
+                <textarea id="user-message" name="message" rows="5" placeholder="請輸入您的問題或建議..." required></textarea>
+                <span class="error-msg" id="message-error">請填寫留言內容</span>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-submit" id="btn-form-submit">
+                <span>送出訊息</span> <i class="fa-solid fa-paper-plane"></i>
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Lightbox Modal for Gallery -->
+  <div class="lightbox-modal" id="lightbox" aria-hidden="true" role="dialog">
+    <button class="lightbox-close" id="lightbox-close-btn" aria-label="關閉預覽">&times;</button>
+    <div class="lightbox-content">
+      <div class="lightbox-image-container">
+        <!-- Rendered placeholder or image inside js -->
+        <div id="lightbox-media-container"></div>
+      </div>
+      <div class="lightbox-caption">
+        <h4 id="lightbox-title">圖片標題</h4>
+        <p id="lightbox-desc">圖片詳細敘述</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast-container" id="toast-container"></div>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="footer-logo">
+            <i class="fa-solid fa-leaf"></i> <span>慈濟大學</span>
+          </div>
+          <p>Tzu Chi University Showcase | 慈悲喜捨 ． 以人為本</p>
+        </div>
+        <div class="footer-links">
+          <div class="link-group">
+            <h4>快速連結</h4>
+            <ul>
+              <li><a href="#hero">首頁</a></li>
+              <li><a href="#about">學校簡介</a></li>
+              <li><a href="#colleges">學院介紹</a></li>
+            </ul>
+          </div>
+          <div class="link-group">
+            <h4>特色資源</h4>
+            <ul>
+              <li><a href="#features">特色亮點</a></li>
+              <li><a href="#gallery">校園風光</a></li>
+              <li><a href="#contact">聯絡我們</a></li>
+            </ul>
+          </div>
+          <div class="link-group">
+            <h4>官方連結</h4>
+            <ul>
+              <li><a href="https://www.tcu.edu.tw" target="_blank" rel="noopener">慈濟大學官網 <i class="fa-solid fa-arrow-up-right-from-square"></i></a></li>
+              <li><a href="https://www.tzuchi.org.tw" target="_blank" rel="noopener">慈濟基金會 <i class="fa-solid fa-arrow-up-right-from-square"></i></a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 慈濟大學介紹網站 (靜態規格展示頁面). 版權所有.</p>
+        <div class="social-icons">
+          <a href="javascript:void(0)" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="javascript:void(0)" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="javascript:void(0)" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Custom JavaScript -->
+  <script src="app.js"></script>
+</body>
+</html>
